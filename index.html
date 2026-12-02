@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a31">
+  <meta name="description" content="Эрхүү хотын төгсөгчдийн шинэ жилийн уулзалтын цахим урилга">
+  <title>Цахим урилга</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Нүүр"><span class="brand-mark">✦</span> С НОВЫМ ГОДОМ<span class="brand-year">2026-2027</span></a>
+    <a class="top-link" href="#rsvp">Ирцээ баталгаажуулах <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> ХАМТДАА ДАХИН УУЛЗАХ ЦАГ ИРЛЭЭ</p>
+        <h1>ОХУ-н ИрГУПС<br><em>ШИНЭ ЖИЛ</em></h1>
+        <p class="hero-sub">Дурсамж үргэлжилнэ. Нөхөрлөл мөнхөрнө.</p>
+        <div class="hero-date">
+          <div><small>ХЭЗЭЭ</small><strong>2026 оны 12 сарын 19-ны 17 цагт</strong></div>
+          <div class="date-divider"></div>
+          <div><small>ХААНА</small><strong>Diamond Palace Event Hall</strong></div>
+        </div>
+        <a class="gold-button" href="#rsvp">ОРОЛЦОХОО БАТАЛГААЖУУЛАХ <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="glow" aria-hidden="true"></div>
+        <img class="hero-art-image" src="assets/irgupts-invitation.png" alt="ИрГУПС-ийн шинэ жилийн баярын урилгын дурсгалын паспорт">
+        <div class="art-caption">A NIGHT TO REMEMBER</div>
+      </div>
+      
+    </section>
+
+    <section class="video-section section-wrap">
+      <div class="section-heading">
+        <p class="eyebrow">A PERSONAL INVITATION</p>
+        <h2>Танд зориулсан <em>урилга</em></h2>
+        <p>Доорх видеог үзээд, уулзалтад оролцох эсэхээ баталгаажуулна уу.</p>
+      </div>
+      <div class="video-frame">
+        <video id="invitationVideo" autoplay muted controls playsinline preload="auto">
+          <source src="assets/invitation.mp4" type="video/mp4">
+          Таны браузер видео тоглуулах боломжгүй байна.
+        </video>
+        <div id="videoFallback" class="video-fallback">
+          <button class="play-symbol" type="button" aria-label="Урилгын видеог тоглуулах">▶</button>
+          <strong>Урилгын видео</strong>
+          <span>Автоматаар эхлэхгүй бол ▶ товчийг дарна уу. Дууг удирдлагаас асаана уу.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="details-section">
+      <div class="section-wrap details-grid">
+        <div>
+          <p class="eyebrow">SAVE THE DATE</p>
+          <h2>Нэгэн үдшийг<br><em>хамтдаа бүтээе</em></h2>
+          <p class="details-intro">Олон жилийн дурсамж, нөхөрлөл, инээд хөөрөөр дүүрэн баярын уулзалтад хүрэлцэн ирээрэй.</p>
+        </div>
+        <div class="detail-cards">
+          <article class="detail-card"><span class="detail-icon">◷</span><div><small>ХЭЗЭЭ</small><strong>2026 оны 12 сарын 19-ны 17 цагт</strong></div></article>
+          <article class="detail-card"><span class="detail-icon">⌖</span><div><small>ХААНА</small><strong>Diamond Palace Event Hall</strong></div></article>
+          <article class="detail-card"><span class="detail-icon">◇</span><div><small>ТАСАЛБАРЫН ҮНЭ</small><strong>299,000 ₮</strong></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp-section section-wrap" id="rsvp">
+      <div class="section-heading">
+        <p class="eyebrow">KINDLY RESPOND</p>
+        <h2>Эрхэм таны шийдвэрийг <em> бид хүлээж байна</em></h2>
+        <p>Нэг хүн анги, найз нөхдийнхөө өмнөөс хамт ирэх хүмүүсийг бүртгүүлж болно.</p>
+      </div>
+
+      <form id="rsvpForm" class="rsvp-card">
+        <div class="form-intro"><span class="form-step">RSVP</span><div><strong>Ирцийн баталгаажуулалт</strong><small>Таны мэдээллийг зөвхөн уулзалтын зохион байгуулалтад ашиглана.</small></div></div>
+        <div class="form-grid">
+          <label>Бүртгүүлэгчийн овог, нэр <b>*</b><input name="leaderName" autocomplete="name" required maxlength="100" placeholder="Овог, нэрээ бичнэ үү"></label>
+          <label>Холбоо барих утас <b>*</b><input name="phone" autocomplete="tel" required inputmode="tel" maxlength="20" placeholder="Утасны дугаар"></label>
+          <label>Төгссөн он <b>*</b><input name="graduationYear" required inputmode="numeric" maxlength="4" placeholder="Жишээ: 2018"></label>
+          <label>Ирцийн хариу <b>*</b>
+            <select name="attendance" id="attendance" required>
+              <option value="">Сонгоно уу</option>
+              <option value="Ирнэ">Тийм, бид очно!</option>
+              <option value="Ирэхгүй">Харамсалтай нь очих боломжгүй</option>
+            </select>
+          </label>
+          <label class="full" id="attendeeNamesWrap">Хамт ирэх хүмүүсийн овог, нэр <span class="optional">(нэг мөрөнд нэг хүний нэр)</span>
+            <textarea name="attendeeNames" id="attendeeNames" rows="4" placeholder="1. Б.Баасанжаргал &#10;2. Л.Базарпүрэв&#10;3. Э.Батболд&#10;4. Л.Батжаргал&#10 "></textarea>
+          </label>
+          <label id="countWrap">Нийт ирэх хүний тоо <b>*</b><input name="attendeeCount" id="attendeeCount" type="number" min="1" max="30" value="1"></label>
+          <label class="full">Нэмэлт тайлбар <span class="optional">(заавал биш)</span><textarea name="notes" rows="2" maxlength="500" placeholder="Зохион байгуулагчдад хэлэх зүйл байвал бичнэ үү"></textarea></label>
+        </div>
+        <label class="consent"><input type="checkbox" required> Миний өгсөн мэдээллийг арга хэмжээний бүртгэлд ашиглахыг зөвшөөрч байна.</label>
+        <button class="gold-button submit-button" id="submitButton" type="submit">БҮРТГЭЛ ИЛГЭЭХ <span>→</span></button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form-note">* тэмдэглэгээтэй талбарыг заавал бөглөнө.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer><span>✦</span> ЭРХҮҮ ХОТЫН *1999 *2000 *2018 ОНЫ ТӨГСӨГЧИД <span>✦</span><small>Нөхөрлөл дурсамжаар үргэлжилнэ</small></footer>
+
+  <iframe name="submitFrame" id="submitFrame" title="Бүртгэлийн хариу" hidden></iframe>
+  <script src="app.js"></script>
+</body>
+</html>
