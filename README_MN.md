@@ -5,8 +5,7 @@
 - `style.css` — загвар
 - `app.js` — видео болон RSVP илгээлт
 - `Code.gs` — Google Apps Script сервер талын код
-- `assets/invitation.mp4` — таны Veo-3 видеог энд хуулна
-- `assets/cover.jpg` — видеоны нүүр зураг (сонголтоор)
+- Урилгын зураг болон видео `index.html` файлд шууд суулгагдсан
 
 ## 1. Google Sheets үүсгэх
 1. https://sheets.google.com руу орж шинэ хүснэгт үүсгэнэ.
@@ -31,16 +30,12 @@
 2. `GAS_WEB_APP_URL` гэсэн мөрөнд өөрийн Web App URL-г хашилтын дотор хуулна.
 3. Save хийнэ.
 
-## 4. Видеогоо нэмэх
-1. Veo-3 видеогоо MP4 форматаар татна.
-2. Файлын нэрийг яг `invitation.mp4` болгоно.
-3. `assets` хавтас дотор хуулна.
-4. Видео 16:9 харьцаатай, боломжтой бол 8–15 секунд, MP4/H.264 байвал тохиромжтой.
-5. Хүсвэл видеоны нүүр зургаа `assets/cover.jpg` нэрээр нэмнэ.
+## 4. Зураг болон видео
+Зураг болон MP4 видео `index.html` дотор суулгагдсан тул GitHub-д тусдаа `assets` хавтас байрлуулах шаардлагагүй. Медиа солих үед шинэ файлуудын өгөгдлийг HTML-д дахин суулгана.
 
 ## 5. GitHub Pages-д байрлуулах
 1. GitHub дээр `irkutsk-newyear-invitation` нэртэй Public repository үүсгэнэ.
-2. Энэ хавтас доторх бүх файлыг repository-ийн үндсэн түвшинд байршуулна. `assets` хавтсыг бүтнээр нь хадгална.
+2. Энэ хавтас доторх бүх файлыг repository-ийн үндсэн түвшинд байршуулна.
 3. Repository → Settings → Pages.
 4. Build and deployment → Deploy from a branch.
 5. Branch: `main`, folder: `/ (root)` → Save.
